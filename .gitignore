@@ -1,0 +1,14 @@
+node_modules/
+.env
+data/
+mongodb_bin/
+*.log
+dist/
+build/
+.DS_Store
+*.apk
+*.ipa
+.expo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
